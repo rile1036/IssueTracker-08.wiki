@@ -41,7 +41,7 @@
 ### 📒 데일리 스크럼
 > 애자일 방법론을 도입하고 있습니다. <br/>
 > 15분만에 핵심만 전달하고자 합니다 🥰
-* [데일리 스크럼](https://github.com/boostcamp-2020/IssueTracker-08/wiki/DAILY-SCRUM)
+* [데일리 스크럼](https://github.com/rile1036/IssueTracker-08/wiki/데일리-스크럼)
 
 <br />
 
