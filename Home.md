@@ -52,6 +52,6 @@
 
 
 ### 🤪 회고
-* [회고 정리](https://github.com/boostcamp-2020/IssueTracker-08/wiki/%ED%9A%8C%EA%B3%A0)
+* [회고 정리](https://github.com/rile1036/IssueTracker-08/wiki/회고-정리)
 
 <br />
