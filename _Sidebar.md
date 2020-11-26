@@ -3,8 +3,8 @@
 
 ### 🔖 기획서
 - [요구사항 분석](https://docs.google.com/spreadsheets/u/1/d/19wkM--KlfBSZAe7_RBzZKZ5Rq0YNnLkuxhtWNhTGxDA/edit?usp=sharing)
-- [iOS](https://github.com/boostcamp-2020/IssueTracker-08/blob/master/sprint-ios.md)
-- [WEB](https://github.com/boostcamp-2020/IssueTracker-08/blob/master/sprint-web.md)
+- [iOS](https://github.com/rile1036/IssueTracker-08/blob/master/sprint-ios.md)
+- [WEB](https://github.com/rile1036/IssueTracker-08/blob/master/sprint-web.md)
 
 ### 📃 문서
 - [DB 명세서 & 스키마](https://github.com/boostcamp-2020/IssueTracker-08/issues/15)
