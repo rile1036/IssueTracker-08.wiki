@@ -46,7 +46,7 @@
 <br />
 
 ### 📃 피어세션
-* [피어세션 정리](https://github.com/boostcamp-2020/IssueTracker-08/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
+* [피어세션 정리](https://github.com/rile1036/IssueTracker-08/wiki/피어세션)
 
 <br />
 
