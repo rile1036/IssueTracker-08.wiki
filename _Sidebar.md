@@ -12,7 +12,7 @@
 
 ### 🤙 팀 약속
 - [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Team-Ground-Rules)  
-- [Github Rules](https://github.com/boostcamp-2020/IssueTracker-08/wiki/Github-Rules)
+- [Github Rules](https://github.com/rile1036/IssueTracker-08/wiki/Github-Rules)
 <details>
   <summary>Code Convention</summary>
   <div markdown="1">
